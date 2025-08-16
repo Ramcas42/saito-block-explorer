@@ -1,0 +1,73 @@
+{
+  "name": "saito-block-explorer",
+  "version": "1.0.0",
+  "description": "A modern, responsive block explorer for the Saito blockchain with real-time price data and live block information",
+  "private": true,
+  "type": "module",
+  "keywords": [
+    "saito",
+    "blockchain",
+    "explorer",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "cryptocurrency"
+  ],
+  "author": "Saito Community",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/saitotech/saito-block-explorer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/saitotech/saito-block-explorer/issues"
+  },
+  "homepage": "https://saito.io/explorer",
+  "dependencies": {
+    "@types/node": "^20.14.9",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.24.1",
+    "lucide-react": "^0.400.0",
+    "clsx": "^2.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.5.3",
+    "vite": "^5.3.3",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.39",
+    "tailwindcss": "^3.4.4"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "lint:fix": "eslint src --ext ts,tsx --fix",
+    "type-check": "tsc --noEmit",
+    "format": "prettier --write \"src/**/*.{ts,tsx,js,jsx,json,css,md}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx,js,jsx,json,css,md}\"",
+    "clean": "rm -rf dist node_modules/.vite",
+    "prebuild": "npm run type-check",
+    "postbuild": "echo 'Build completed successfully!'"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
